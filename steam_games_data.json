@@ -1,0 +1,1250 @@
+[
+    {
+        "nombre": "Call of Duty® 4: Modern Warfare® (2007)",
+        "fecha_lanzamiento": "12 Nov, 2007",
+        "precio_cop": "$88,099 COP",
+        "precio_cop_descuento": "$44,023 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.03%",
+        "almacenamiento_gb": "8.0 GB",
+        "app_id": 7940
+    },
+    {
+        "nombre": "Tomb Raider: Anniversary",
+        "fecha_lanzamiento": "5 Jun, 2007",
+        "precio_cop": "$30,400 COP",
+        "precio_cop_descuento": "$3,314 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "89.1%",
+        "almacenamiento_gb": "4.0 GB",
+        "app_id": 8000
+    },
+    {
+        "nombre": "Borderlands Game of the Year",
+        "fecha_lanzamiento": "31 Aug, 2023",
+        "precio_cop": "$79,990 COP",
+        "precio_cop_descuento": "$26,381 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "67.02%",
+        "almacenamiento_gb": "1.0 GB",
+        "app_id": 8980
+    },
+    {
+        "nombre": "Return to Castle Wolfenstein",
+        "fecha_lanzamiento": "3 Aug, 2007",
+        "precio_cop": "$14,900 COP",
+        "precio_cop_descuento": "$5,942 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.12%",
+        "almacenamiento_gb": "No disponible",
+        "app_id": 9010
+    },
+    {
+        "nombre": "Call of Duty: World at War",
+        "fecha_lanzamiento": "18 Nov, 2008",
+        "precio_cop": "$88,099 COP",
+        "precio_cop_descuento": "$66,065 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "25.01%",
+        "almacenamiento_gb": "1.0 GB",
+        "app_id": 10090
+    },
+    {
+        "nombre": "Max Payne 2: The Fall of Max Payne",
+        "fecha_lanzamiento": "6 Jan, 2011",
+        "precio_cop": "$5,875 COP",
+        "precio_cop_descuento": "$1,464 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.08%",
+        "almacenamiento_gb": "1.5 GB",
+        "app_id": 12150
+    },
+    {
+        "nombre": "Alice: Madness Returns",
+        "fecha_lanzamiento": "17 Jun, 2011",
+        "precio_cop": "$9,999 COP",
+        "precio_cop_descuento": "$2,492 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.08%",
+        "almacenamiento_gb": "8.5 GB",
+        "app_id": 19680
+    },
+    {
+        "nombre": "F.E.A.R.",
+        "fecha_lanzamiento": "21 May, 2010",
+        "precio_cop": "$23,500 COP",
+        "precio_cop_descuento": "$4,681 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.08%",
+        "almacenamiento_gb": "17.0 GB (mín) / 1.0 GB (recomendado)",
+        "app_id": 21090
+    },
+    {
+        "nombre": "STAR WARS™ - The Force Unleashed™ Ultimate Sith Edition",
+        "fecha_lanzamiento": "15 Dec, 2009",
+        "precio_cop": "$16,625 COP",
+        "precio_cop_descuento": "$5,814 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "65.03%",
+        "almacenamiento_gb": "2.0 GB",
+        "app_id": 32430
+    },
+    {
+        "nombre": "Batman: Arkham Asylum Game of the Year Edition",
+        "fecha_lanzamiento": "26 Mar, 2010",
+        "precio_cop": "$64,999 COP",
+        "precio_cop_descuento": "$9,724 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "85.04%",
+        "almacenamiento_gb": "1.0 GB",
+        "app_id": 35140
+    },
+    {
+        "nombre": "Warhammer 40,000: Space Marine - Anniversary Edition",
+        "fecha_lanzamiento": "5 Sep, 2011",
+        "precio_cop": "$91,900 COP",
+        "precio_cop_descuento": "$22,957 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.02%",
+        "almacenamiento_gb": "1.0 GB (mín) / 1.0 GB (recomendado)",
+        "app_id": 55150
+    },
+    {
+        "nombre": "Call of Duty®: Black Ops II",
+        "fecha_lanzamiento": "12 Nov, 2012",
+        "precio_cop": "$264,299 COP",
+        "precio_cop_descuento": "$87,192 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "67.01%",
+        "almacenamiento_gb": "2.0 GB",
+        "app_id": 202970
+    },
+    {
+        "nombre": "Tomb Raider Game of the Year",
+        "fecha_lanzamiento": "4 Mar, 2013",
+        "precio_cop": "$67,600 COP",
+        "precio_cop_descuento": "$6,767 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "89.99%",
+        "almacenamiento_gb": "1.0 GB (mín) / 4.0 GB (recomendado)",
+        "app_id": 203160
+    },
+    {
+        "nombre": "South Park™: The Stick of Truth™",
+        "fecha_lanzamiento": "3 Mar, 2014",
+        "precio_cop": "$89,900 COP",
+        "precio_cop_descuento": "$17,953 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.03%",
+        "almacenamiento_gb": "2.0 GB (mín) / 4.0 GB (recomendado)",
+        "app_id": 213670
+    },
+    {
+        "nombre": "Castlevania: Lords of Shadow – Ultimate Edition",
+        "fecha_lanzamiento": "27 Aug, 2013",
+        "precio_cop": "$60,000 COP",
+        "precio_cop_descuento": "$11,982 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.03%",
+        "almacenamiento_gb": "1.0 GB (mín) / 2.0 GB (recomendado)",
+        "app_id": 234080
+    },
+    {
+        "nombre": "Hotline Miami 2: Wrong Number",
+        "fecha_lanzamiento": "10 Mar, 2015",
+        "precio_cop": "$37,500 COP",
+        "precio_cop_descuento": "$5,602 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "85.06%",
+        "almacenamiento_gb": "1.0 GB (mín) / 2.0 GB (recomendado)",
+        "app_id": 274170
+    },
+    {
+        "nombre": "Ori and the Blind Forest: Definitive Edition",
+        "fecha_lanzamiento": "27 Apr, 2016",
+        "precio_cop": "$22,475 COP",
+        "precio_cop_descuento": "$5,610 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.04%",
+        "almacenamiento_gb": "4.0 GB (mín) / 4.0 GB (recomendado)",
+        "app_id": 387290
+    },
+    {
+        "nombre": "Judas",
+        "fecha_lanzamiento": "Coming soon",
+        "precio_cop": "No disponible",
+        "precio_cop_descuento": "No disponible (Coming Soon)",
+        "proton_tier": "No disponible (Coming Soon)",
+        "mayor_descuento_6m": "No disponible (Coming Soon)",
+        "app_id": 388860
+    },
+    {
+        "nombre": "Little Nightmares",
+        "fecha_lanzamiento": "27 Apr, 2017",
+        "precio_cop": "$77,900 COP",
+        "precio_cop_descuento": "$19,444 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.04%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 424840
+    },
+    {
+        "nombre": "Katana ZERO",
+        "fecha_lanzamiento": "18 Apr, 2019",
+        "precio_cop": "$37,500 COP",
+        "precio_cop_descuento": "$22,489 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "40.03%",
+        "almacenamiento_gb": "1.0 GB (mín) / 2.0 GB (recomendado)",
+        "app_id": 460950
+    },
+    {
+        "nombre": "Quantum Break",
+        "fecha_lanzamiento": "29 Sep, 2016",
+        "precio_cop": "$18,750 COP",
+        "precio_cop_descuento": "$3,746 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.02%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 474960
+    },
+    {
+        "nombre": "GRIS",
+        "fecha_lanzamiento": "13 Dec, 2018",
+        "precio_cop": "$37,500 COP",
+        "precio_cop_descuento": "$7,481 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.05%",
+        "almacenamiento_gb": "4.0 GB",
+        "app_id": 683320
+    },
+    {
+        "nombre": "Sunset Overdrive",
+        "fecha_lanzamiento": "16 Nov, 2018",
+        "precio_cop": "$9,975 COP",
+        "precio_cop_descuento": "$2,490 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.04%",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 847370
+    },
+    {
+        "nombre": "System Shock 2: 25th Anniversary Remaster",
+        "fecha_lanzamiento": "26 Jun, 2025",
+        "precio_cop": "$70,000 COP",
+        "precio_cop_descuento": "$27,986 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.02%",
+        "almacenamiento_gb": "2.0 GB (mín) / 4.0 GB (recomendado)",
+        "app_id": 866570
+    },
+    {
+        "nombre": "Death's Door",
+        "fecha_lanzamiento": "20 Jul, 2021",
+        "precio_cop": "$47,500 COP",
+        "precio_cop_descuento": "$9,481 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.04%",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 894020
+    },
+    {
+        "nombre": "Terminator: Resistance",
+        "fecha_lanzamiento": "14 Nov, 2019",
+        "precio_cop": "$81,750 COP",
+        "precio_cop_descuento": "$16,334 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.02%",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 954740
+    },
+    {
+        "nombre": "METAL EDEN",
+        "fecha_lanzamiento": "2 Sep, 2025",
+        "precio_cop": "$149,989 COP",
+        "precio_cop_descuento": "$74,980 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.01%",
+        "almacenamiento_gb": "16.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 990380
+    },
+    {
+        "nombre": "Sniper Elite 5",
+        "fecha_lanzamiento": "25 May, 2022",
+        "precio_cop": "$6,850 COP",
+        "precio_cop_descuento": "$684 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "90.02%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1029690
+    },
+    {
+        "nombre": "GRIME",
+        "fecha_lanzamiento": "2 Aug, 2021",
+        "precio_cop": "$33,500 COP",
+        "precio_cop_descuento": "$15,068 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "55.02%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 1123050
+    },
+    {
+        "nombre": "Days Gone",
+        "fecha_lanzamiento": "17 May, 2021",
+        "precio_cop": "$149,000 COP",
+        "precio_cop_descuento": "$59,570 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.02%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1259420
+    },
+    {
+        "nombre": "Turbo Overkill",
+        "fecha_lanzamiento": "11 Aug, 2023",
+        "precio_cop": "$47,500 COP",
+        "precio_cop_descuento": "$23,736 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.03%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1328350
+    },
+    {
+        "nombre": "POSTAL: Brain Damaged",
+        "fecha_lanzamiento": "9 Jun, 2022",
+        "precio_cop": "$47,500 COP",
+        "precio_cop_descuento": "$11,856 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.04%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 1359980
+    },
+    {
+        "nombre": "DELTARUNE",
+        "fecha_lanzamiento": "4 Jun, 2025",
+        "precio_cop": "$58,800 COP",
+        "precio_cop_descuento": "$47,034 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "20.01%",
+        "almacenamiento_gb": "2.0 GB (mín) / 4.0 GB (recomendado)",
+        "app_id": 1671210
+    },
+    {
+        "nombre": "Deadlink",
+        "fecha_lanzamiento": "27 Jul, 2023",
+        "precio_cop": "$58,800 COP",
+        "precio_cop_descuento": "$32,328 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "45.02%",
+        "almacenamiento_gb": "6.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1676130
+    },
+    {
+        "nombre": "Dead Space",
+        "fecha_lanzamiento": "27 Jan, 2023",
+        "precio_cop": "$46,999 COP",
+        "precio_cop_descuento": "$7,045 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "85.01%",
+        "almacenamiento_gb": "16.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1693980
+    },
+    {
+        "nombre": "Have a Nice Death",
+        "fecha_lanzamiento": "22 Mar, 2023",
+        "precio_cop": "$63,000 COP",
+        "precio_cop_descuento": "$25,187 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.02%",
+        "almacenamiento_gb": "4.0 GB",
+        "app_id": 1740720
+    },
+    {
+        "nombre": "ILL",
+        "fecha_lanzamiento": "To be announced",
+        "precio_cop": "No disponible",
+        "precio_cop_descuento": "No disponible (Coming Soon)",
+        "proton_tier": "No disponible (Coming Soon)",
+        "mayor_descuento_6m": "No disponible (Coming Soon)",
+        "app_id": 1757350
+    },
+    {
+        "nombre": "DRAGON BALL: Sparking! ZERO",
+        "fecha_lanzamiento": "10 Oct, 2024",
+        "precio_cop": "$154,950 COP",
+        "precio_cop_descuento": "$77,460 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1790600
+    },
+    {
+        "nombre": "Crisol: Theater of Idols",
+        "fecha_lanzamiento": "10 Feb, 2026",
+        "precio_cop": "No disponible",
+        "precio_cop_descuento": "No disponible (Coming Soon)",
+        "proton_tier": "No disponible (Coming Soon)",
+        "mayor_descuento_6m": "No disponible (Coming Soon)",
+        "app_id": 1790930
+    },
+    {
+        "nombre": "Rubinite",
+        "fecha_lanzamiento": "Q2 2026",
+        "precio_cop": "No disponible",
+        "precio_cop_descuento": "No disponible (Coming Soon)",
+        "proton_tier": "No disponible (Coming Soon)",
+        "mayor_descuento_6m": "No disponible (Coming Soon)",
+        "app_id": 1845250
+    },
+    {
+        "nombre": "Clair Obscur: Expedition 33",
+        "fecha_lanzamiento": "24 Apr, 2025",
+        "precio_cop": "$153,000 COP",
+        "precio_cop_descuento": "$122,400 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "20.0%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1903340
+    },
+    {
+        "nombre": "Warhammer 40,000: Boltgun",
+        "fecha_lanzamiento": "23 May, 2023",
+        "precio_cop": "$79,900 COP",
+        "precio_cop_descuento": "$31,936 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.03%",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 2005010
+    },
+    {
+        "nombre": "Resident Evil 4",
+        "fecha_lanzamiento": "23 Mar, 2023",
+        "precio_cop": "$121,800 COP",
+        "precio_cop_descuento": "$48,696 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.02%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 2050650
+    },
+    {
+        "nombre": "Cronos: The New Dawn",
+        "fecha_lanzamiento": "5 Sep, 2025",
+        "precio_cop": "$224,989 COP",
+        "precio_cop_descuento": "$168,742 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "25.0%",
+        "almacenamiento_gb": "16.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 2101960
+    },
+    {
+        "nombre": "Warhammer 40,000: Space Marine 2",
+        "fecha_lanzamiento": "9 Sep, 2024",
+        "precio_cop": "$189,900 COP",
+        "precio_cop_descuento": "$75,941 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 2183900
+    },
+    {
+        "nombre": "LEGO® Batman™: Legacy of the Dark Knight",
+        "fecha_lanzamiento": "29 May, 2026",
+        "precio_cop": "$234,999 COP",
+        "precio_cop_descuento": "No disponible (Coming Soon)",
+        "proton_tier": "No disponible (Coming Soon)",
+        "mayor_descuento_6m": "No disponible (Coming Soon)",
+        "app_id": 2215200
+    },
+    {
+        "nombre": "Railborn",
+        "fecha_lanzamiento": "To be announced",
+        "precio_cop": "No disponible",
+        "precio_cop_descuento": "No disponible (Coming Soon)",
+        "proton_tier": "No disponible (Coming Soon)",
+        "mayor_descuento_6m": "No disponible (Coming Soon)",
+        "app_id": 2340970
+    },
+    {
+        "nombre": "Mariachi Legends",
+        "fecha_lanzamiento": "Q2 2026",
+        "precio_cop": "No disponible",
+        "precio_cop_descuento": "No disponible (Coming Soon)",
+        "proton_tier": "No disponible (Coming Soon)",
+        "mayor_descuento_6m": "No disponible (Coming Soon)",
+        "app_id": 2376260
+    },
+    {
+        "nombre": "Gears of War: Reloaded",
+        "fecha_lanzamiento": "26 Aug, 2025",
+        "precio_cop": "$159,900 COP",
+        "precio_cop_descuento": "$79,934 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 2523720
+    },
+    {
+        "nombre": "The Rogue Prince of Persia",
+        "fecha_lanzamiento": "20 Aug, 2025",
+        "precio_cop": "$119,900 COP",
+        "precio_cop_descuento": "$59,926 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.02%",
+        "almacenamiento_gb": "8.0 GB",
+        "app_id": 2717880
+    },
+    {
+        "nombre": "Grand Theft Auto V Enhanced",
+        "fecha_lanzamiento": "4 Mar, 2025",
+        "precio_cop": "$59,950 COP",
+        "precio_cop_descuento": "$29,963 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.02%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 3240220
+    },
+    {
+        "nombre": "Tides of Annihilation",
+        "fecha_lanzamiento": "Coming soon",
+        "precio_cop": "No disponible",
+        "precio_cop_descuento": "No disponible (Coming Soon)",
+        "proton_tier": "No disponible (Coming Soon)",
+        "mayor_descuento_6m": "No disponible (Coming Soon)",
+        "app_id": 3292470
+    },
+    {
+        "nombre": "Stellar Blade™",
+        "fecha_lanzamiento": "11 Jun, 2025",
+        "precio_cop": "$219,000 COP",
+        "precio_cop_descuento": "$175,200 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "20.0%",
+        "almacenamiento_gb": "16.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 3489700
+    },
+    {
+        "nombre": "Twin Shot Deluxe",
+        "fecha_lanzamiento": "Coming soon",
+        "precio_cop": "No disponible",
+        "precio_cop_descuento": "No disponible (Coming Soon)",
+        "proton_tier": "No disponible (Coming Soon)",
+        "mayor_descuento_6m": "No disponible (Coming Soon)",
+        "app_id": 3618520
+    },
+    {
+        "nombre": "Hades",
+        "fecha_lanzamiento": "17 Sep, 2020",
+        "precio_cop": "$58,800 COP",
+        "precio_cop_descuento": "$14,682 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.03%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 1145360
+    },
+    {
+        "nombre": "Age of Empires: Definitive Edition",
+        "fecha_lanzamiento": "19 Aug, 2019",
+        "precio_cop": "$39,900 COP",
+        "precio_cop_descuento": "$9,959 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.04%",
+        "almacenamiento_gb": "4.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1017900
+    },
+    {
+        "nombre": "Cult of the Lamb",
+        "fecha_lanzamiento": "11 Aug, 2022",
+        "precio_cop": "$28,000 COP",
+        "precio_cop_descuento": "$11,194 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.02%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 1313140
+    },
+    {
+        "nombre": "Blasphemous",
+        "fecha_lanzamiento": "10 Sep, 2019",
+        "precio_cop": "$15,975 COP",
+        "precio_cop_descuento": "$1,591 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "90.04%",
+        "almacenamiento_gb": "4.0 GB (mín) / 4.0 GB (recomendado)",
+        "app_id": 774361
+    },
+    {
+        "nombre": "Celeste",
+        "fecha_lanzamiento": "25 Jan, 2018",
+        "precio_cop": "$47,500 COP",
+        "precio_cop_descuento": "$11,856 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.04%",
+        "almacenamiento_gb": "2.0 GB",
+        "app_id": 504230
+    },
+    {
+        "nombre": "ULTRAKILL",
+        "fecha_lanzamiento": "3 Sep, 2020",
+        "precio_cop": "$58,800 COP",
+        "precio_cop_descuento": "$41,154 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "30.01%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 1229490
+    },
+    {
+        "nombre": "Nine Sols",
+        "fecha_lanzamiento": "28 May, 2024",
+        "precio_cop": "$70,000 COP",
+        "precio_cop_descuento": "$34,986 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.02%",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 1809540
+    },
+    {
+        "nombre": "Crash Bandicoot™ 4: It’s About Time",
+        "fecha_lanzamiento": "18 Oct, 2022",
+        "precio_cop": "$176,199 COP",
+        "precio_cop_descuento": "$88,082 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1378990
+    },
+    {
+        "nombre": "Inscryption",
+        "fecha_lanzamiento": "19 Oct, 2021",
+        "precio_cop": "$50,000 COP",
+        "precio_cop_descuento": "$14,980 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "70.04%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 1092790
+    },
+    {
+        "nombre": "DARK SOULS™: REMASTERED",
+        "fecha_lanzamiento": "23 May, 2018",
+        "precio_cop": "$133,900 COP",
+        "precio_cop_descuento": "$66,937 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.01%",
+        "almacenamiento_gb": "6.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 570940
+    },
+    {
+        "nombre": "Black Mesa",
+        "fecha_lanzamiento": "6 Mar, 2020",
+        "precio_cop": "$47,500 COP",
+        "precio_cop_descuento": "$9,481 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.04%",
+        "almacenamiento_gb": "6.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 362890
+    },
+    {
+        "nombre": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+        "fecha_lanzamiento": "20 Mar, 2007",
+        "precio_cop": "$60,900 COP",
+        "precio_cop_descuento": "$60,900 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "0.0%",
+        "almacenamiento_gb": "6.0 GB (mín) / 2.0 GB (recomendado)",
+        "app_id": 4500
+    },
+    {
+        "nombre": "ELDEN RING",
+        "fecha_lanzamiento": "24 Feb, 2022",
+        "precio_cop": "$201,900 COP",
+        "precio_cop_descuento": "$131,215 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "35.01%",
+        "almacenamiento_gb": "12.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1245620
+    },
+    {
+        "nombre": "Wolfenstein: The New Order",
+        "fecha_lanzamiento": "19 May, 2014",
+        "precio_cop": "$59,900 COP",
+        "precio_cop_descuento": "$11,956 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.04%",
+        "almacenamiento_gb": "4.0 GB",
+        "app_id": 201810
+    },
+    {
+        "nombre": "Wolfenstein II: The New Colossus",
+        "fecha_lanzamiento": "26 Oct, 2017",
+        "precio_cop": "$128,900 COP",
+        "precio_cop_descuento": "$19,309 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "85.02%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 612880
+    },
+    {
+        "nombre": "Assassin's Creed™: Director's Cut Edition",
+        "fecha_lanzamiento": "9 Apr, 2008",
+        "precio_cop": "$59,900 COP",
+        "precio_cop_descuento": "$14,951 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.04%",
+        "almacenamiento_gb": "1.0 GB",
+        "app_id": 15100
+    },
+    {
+        "nombre": "NieR:Automata™",
+        "fecha_lanzamiento": "17 Mar, 2017",
+        "precio_cop": "$49,329 COP",
+        "precio_cop_descuento": "$17,255 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "65.02%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 524220
+    },
+    {
+        "nombre": "Middle-earth™: Shadow of Mordor™",
+        "fecha_lanzamiento": "30 Sep, 2014",
+        "precio_cop": "$64,999 COP",
+        "precio_cop_descuento": "$12,974 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.04%",
+        "almacenamiento_gb": "3.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 241930
+    },
+    {
+        "nombre": "Sekiro™: Shadows Die Twice - GOTY Edition",
+        "fecha_lanzamiento": "21 Mar, 2019",
+        "precio_cop": "$249,100 COP",
+        "precio_cop_descuento": "$124,525 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.01%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 814380
+    },
+    {
+        "nombre": "Red Dead Redemption 2",
+        "fecha_lanzamiento": "5 Dec, 2019",
+        "precio_cop": "$59,999 COP",
+        "precio_cop_descuento": "$14,994 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 12.0 GB (recomendado)",
+        "app_id": 1174180
+    },
+    {
+        "nombre": "Alien: Isolation",
+        "fecha_lanzamiento": "6 Oct, 2014",
+        "precio_cop": "$130,000 COP",
+        "precio_cop_descuento": "$25,974 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.02%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 214490
+    },
+    {
+        "nombre": "MADiSON",
+        "fecha_lanzamiento": "7 Jul, 2022",
+        "precio_cop": "$59,999 COP",
+        "precio_cop_descuento": "$35,993 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "40.01%",
+        "almacenamiento_gb": "6.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 1670870
+    },
+    {
+        "nombre": "Horizon Zero Dawn™ Complete Edition",
+        "fecha_lanzamiento": "7 Aug, 2020",
+        "precio_cop": "No disponible",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1151640
+    },
+    {
+        "nombre": "Prey",
+        "fecha_lanzamiento": "4 May, 2017",
+        "precio_cop": "$90,000 COP",
+        "precio_cop_descuento": "$17,973 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.03%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 480490
+    },
+    {
+        "nombre": "Resident Evil 7 Biohazard",
+        "fecha_lanzamiento": "23 Jan, 2017",
+        "precio_cop": "$63,000 COP",
+        "precio_cop_descuento": "$25,181 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.03%",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 418370
+    },
+    {
+        "nombre": "Resident Evil Village",
+        "fecha_lanzamiento": "6 May, 2021",
+        "precio_cop": "$121,800 COP",
+        "precio_cop_descuento": "$30,426 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.02%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1196590
+    },
+    {
+        "nombre": "UNCHARTED™: Legacy of Thieves Collection",
+        "fecha_lanzamiento": "19 Oct, 2022",
+        "precio_cop": "$184,000 COP",
+        "precio_cop_descuento": "$60,702 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "67.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1659420
+    },
+    {
+        "nombre": "Forza Horizon 5",
+        "fecha_lanzamiento": "8 Nov, 2021",
+        "precio_cop": "$107,450 COP",
+        "precio_cop_descuento": "$53,714 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1551360
+    },
+    {
+        "nombre": "Mass Effect™ Legendary Edition",
+        "fecha_lanzamiento": "14 May, 2021",
+        "precio_cop": "$32,249 COP",
+        "precio_cop_descuento": "$2,573 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "92.02%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1328670
+    },
+    {
+        "nombre": "Devil May Cry 5",
+        "fecha_lanzamiento": "7 Mar, 2019",
+        "precio_cop": "$96,600 COP",
+        "precio_cop_descuento": "$24,121 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.03%",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 601150
+    },
+    {
+        "nombre": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+        "fecha_lanzamiento": "1 Sep, 2015",
+        "precio_cop": "$109,000 COP",
+        "precio_cop_descuento": "$109,000 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "0.0%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 287700
+    },
+    {
+        "nombre": "God of War",
+        "fecha_lanzamiento": "14 Jan, 2022",
+        "precio_cop": "$184,000 COP",
+        "precio_cop_descuento": "$73,582 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 1593500
+    },
+    {
+        "nombre": "Ghost of Tsushima DIRECTOR'S CUT",
+        "fecha_lanzamiento": "16 May, 2024",
+        "precio_cop": "$219,000 COP",
+        "precio_cop_descuento": "$131,378 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "40.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 2215430
+    },
+    {
+        "nombre": "Sea of Stars",
+        "fecha_lanzamiento": "28 Aug, 2023",
+        "precio_cop": "$81,000 COP",
+        "precio_cop_descuento": "$48,592 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "40.01%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 1244090
+    },
+    {
+        "nombre": "Another Crab's Treasure",
+        "fecha_lanzamiento": "25 Apr, 2024",
+        "precio_cop": "$42,000 COP",
+        "precio_cop_descuento": "$20,992 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.02%",
+        "almacenamiento_gb": "4.0 GB",
+        "app_id": 1887840
+    },
+    {
+        "nombre": "Bully: Scholarship Edition",
+        "fecha_lanzamiento": "23 Dec, 2010",
+        "precio_cop": "$11,200 COP",
+        "precio_cop_descuento": "$3,916 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "65.04%",
+        "almacenamiento_gb": "1.0 GB",
+        "app_id": 12200
+    },
+    {
+        "nombre": "Prince of Persia®: The Sands of Time",
+        "fecha_lanzamiento": "21 Nov, 2008",
+        "precio_cop": "$29,900 COP",
+        "precio_cop_descuento": "$5,956 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "80.08%",
+        "almacenamiento_gb": "1.5 GB",
+        "app_id": 13600
+    },
+    {
+        "nombre": "Dead Space (2008)",
+        "fecha_lanzamiento": "9 Jan, 2009",
+        "precio_cop": "$26,796 COP",
+        "precio_cop_descuento": "$10,710 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.03%",
+        "almacenamiento_gb": "1.0 GB",
+        "app_id": 17470
+    },
+    {
+        "nombre": "The Binding of Isaac: Rebirth",
+        "fecha_lanzamiento": "4 Nov, 2014",
+        "precio_cop": "$25,000 COP",
+        "precio_cop_descuento": "$12,492 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.03%",
+        "almacenamiento_gb": "2.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 250900
+    },
+    {
+        "nombre": "SOMA",
+        "fecha_lanzamiento": "21 Sep, 2015",
+        "precio_cop": "$70,000 COP",
+        "precio_cop_descuento": "$3,479 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "95.03%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 282140
+    },
+    {
+        "nombre": "Stardew Valley",
+        "fecha_lanzamiento": "26 Feb, 2016",
+        "precio_cop": "$32,000 COP",
+        "precio_cop_descuento": "$19,190 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "40.03%",
+        "almacenamiento_gb": "2.0 GB",
+        "app_id": 413150
+    },
+    {
+        "nombre": "Devil May Cry HD Collection",
+        "fecha_lanzamiento": "13 Mar, 2018",
+        "precio_cop": "$96,600 COP",
+        "precio_cop_descuento": "$31,859 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "67.02%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 631510
+    },
+    {
+        "nombre": "Atomic Heart",
+        "fecha_lanzamiento": "20 Feb, 2023",
+        "precio_cop": "$199,900 COP",
+        "precio_cop_descuento": "$49,955 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 668580
+    },
+    {
+        "nombre": "Destroy All Humans!",
+        "fecha_lanzamiento": "28 Jul, 2020",
+        "precio_cop": "$15,225 COP",
+        "precio_cop_descuento": "$3,802 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.03%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 803330
+    },
+    {
+        "nombre": "Disney Epic Mickey: Rebrushed",
+        "fecha_lanzamiento": "24 Sep, 2024",
+        "precio_cop": "$43,000 COP",
+        "precio_cop_descuento": "$14,328 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "66.68%",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 1522160
+    },
+    {
+        "nombre": "Lies of P",
+        "fecha_lanzamiento": "18 Sep, 2023",
+        "precio_cop": "$220,000 COP",
+        "precio_cop_descuento": "$109,978 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1627720
+    },
+    {
+        "nombre": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
+        "fecha_lanzamiento": "13 Jun, 2024",
+        "precio_cop": "$90,450 COP",
+        "precio_cop_descuento": "$45,216 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.01%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 2552430
+    },
+    {
+        "nombre": "The Witcher 2: Assassins of Kings Enhanced Edition",
+        "fecha_lanzamiento": "16 Apr, 2012",
+        "precio_cop": "$64,999 COP",
+        "precio_cop_descuento": "$9,724 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "85.04%",
+        "almacenamiento_gb": "1.5 GB (mín) / 3.0 GB (recomendado)",
+        "app_id": 20920
+    },
+    {
+        "nombre": "Alan Wake",
+        "fecha_lanzamiento": "16 Feb, 2012",
+        "precio_cop": "$37,500 COP",
+        "precio_cop_descuento": "$2,475 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "93.4%",
+        "almacenamiento_gb": "2.0 GB (mín) / 4.0 GB (recomendado)",
+        "app_id": 108710
+    },
+    {
+        "nombre": "Dishonored",
+        "fecha_lanzamiento": "8 Oct, 2012",
+        "precio_cop": "$30,900 COP",
+        "precio_cop_descuento": "$7,700 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "75.08%",
+        "almacenamiento_gb": "3.0 GB (mín) / 4.0 GB (recomendado)",
+        "app_id": 205100
+    },
+    {
+        "nombre": "TUNIC",
+        "fecha_lanzamiento": "16 Mar, 2022",
+        "precio_cop": "$70,000 COP",
+        "precio_cop_descuento": "$34,986 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "50.02%",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 553420
+    },
+    {
+        "nombre": "Moonlighter",
+        "fecha_lanzamiento": "29 May, 2018",
+        "precio_cop": "$4,650 COP",
+        "precio_cop_descuento": "$463 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "90.05%",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 606150
+    },
+    {
+        "nombre": "Mafia: Definitive Edition",
+        "fecha_lanzamiento": "24 Sep, 2020",
+        "precio_cop": "$159,999 COP",
+        "precio_cop_descuento": "$23,968 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "85.02%",
+        "almacenamiento_gb": "6.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1030840
+    },
+    {
+        "nombre": "Marvel’s Spider-Man Remastered",
+        "fecha_lanzamiento": "12 Aug, 2022",
+        "precio_cop": "$219,000 COP",
+        "precio_cop_descuento": "$87,578 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1817070
+    },
+    {
+        "nombre": "Ratchet & Clank: Rift Apart",
+        "fecha_lanzamiento": "26 Jul, 2023",
+        "precio_cop": "$219,000 COP",
+        "precio_cop_descuento": "$87,578 COP",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "60.01%",
+        "almacenamiento_gb": "8.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1895880
+    },
+    {
+        "nombre": "MOUSE: P.I. For Hire",
+        "fecha_lanzamiento": "19 Mar, 2026",
+        "precio_cop": "No disponible",
+        "precio_cop_descuento": "No disponible (Coming Soon)",
+        "proton_tier": "No disponible (Coming Soon)",
+        "mayor_descuento_6m": "No disponible (Coming Soon)",
+        "app_id": 2416450
+    },
+    {
+        "nombre": "DOOM Eternal",
+        "fecha_lanzamiento": "19 Mar, 2020",
+        "precio_cop": "$120,000 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 782330
+    },
+    {
+        "nombre": "Prodeus",
+        "fecha_lanzamiento": "23 Sep, 2022",
+        "precio_cop": "$49,900 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "2.0 GB (mín) / 6.0 GB (recomendado)",
+        "app_id": 964800
+    },
+    {
+        "nombre": "Cyberpunk 2077",
+        "fecha_lanzamiento": "9 Dec, 2020",
+        "precio_cop": "$199,000 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "12.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1091500
+    },
+    {
+        "nombre": "Black Myth: Wukong",
+        "fecha_lanzamiento": "19 Aug, 2024",
+        "precio_cop": "$199,000 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "16.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 2358720
+    },
+    {
+        "nombre": "SILENT HILL 2",
+        "fecha_lanzamiento": "7 Oct, 2024",
+        "precio_cop": "$187,354 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "16.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 2124490
+    },
+    {
+        "nombre": "PSYCHOFINGER",
+        "fecha_lanzamiento": "To be announced",
+        "precio_cop": "No disponible",
+        "precio_cop_descuento": "No disponible (Coming Soon)",
+        "proton_tier": "No disponible (Coming Soon)",
+        "mayor_descuento_6m": "No disponible (Coming Soon)",
+        "app_id": 2617870
+    },
+    {
+        "nombre": "Red Dead Redemption",
+        "fecha_lanzamiento": "29 Oct, 2024",
+        "precio_cop": "$99,999 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 2668510
+    },
+    {
+        "nombre": "Resident Evil 2",
+        "fecha_lanzamiento": "24 Jan, 2019",
+        "precio_cop": "$121,800 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 883710
+    },
+    {
+        "nombre": "The Last of Us™ Part I",
+        "fecha_lanzamiento": "28 Mar, 2023",
+        "precio_cop": "$219,000 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "16.0 GB (mín) / 16.0 GB (recomendado)",
+        "app_id": 1888930
+    },
+    {
+        "nombre": "System Shock",
+        "fecha_lanzamiento": "30 May, 2023",
+        "precio_cop": "$149,989 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "4.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 482400
+    },
+    {
+        "nombre": "RetroSpace",
+        "fecha_lanzamiento": "To be announced",
+        "precio_cop": "No disponible",
+        "precio_cop_descuento": "No disponible (Coming Soon)",
+        "proton_tier": "No disponible (Coming Soon)",
+        "mayor_descuento_6m": "No disponible (Coming Soon)",
+        "app_id": 2067820
+    },
+    {
+        "nombre": "Prince of Persia The Lost Crown",
+        "fecha_lanzamiento": "8 Aug, 2024",
+        "precio_cop": "$119,900 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 2751000
+    },
+    {
+        "nombre": "Enter the Gungeon",
+        "fecha_lanzamiento": "5 Apr, 2016",
+        "precio_cop": "$37,500 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "2.0 GB",
+        "app_id": 311690
+    },
+    {
+        "nombre": "Crysis Remastered",
+        "fecha_lanzamiento": "17 Sep, 2021",
+        "precio_cop": "$39,500 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "8.0 GB (mín) / 12.0 GB (recomendado)",
+        "app_id": 1715130
+    },
+    {
+        "nombre": "Balatro",
+        "fecha_lanzamiento": "20 Feb, 2024",
+        "precio_cop": "$37,500 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "1.0 GB",
+        "app_id": 2379780
+    },
+    {
+        "nombre": "High On Life",
+        "fecha_lanzamiento": "13 Dec, 2022",
+        "precio_cop": "$82,500 COP",
+        "precio_cop_descuento": "No disponible",
+        "proton_tier": "platinum",
+        "mayor_descuento_6m": "No disponible",
+        "almacenamiento_gb": "8.0 GB (mín) / 8.0 GB (recomendado)",
+        "app_id": 1583230
+    }
+]
